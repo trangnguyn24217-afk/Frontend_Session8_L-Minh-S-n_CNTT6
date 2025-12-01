@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-box {
+    background: #483E5F;
+    background: linear-gradient(35deg,rgba(72, 62, 95, 1) 0%, rgba(80, 64, 93, 1) 52%, rgba(82, 66, 95, 1) 0%, rgba(81, 68, 96, 1) 100%);
+    width: 700px;
+    height: auto;
+    padding: 20px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-header {
+    color: white;
+    display: flex;
+    gap: 15px;
+}
+
+.header {
+    width: 360px;
+}
+
+.header input {
+    border: 2px solid #6e647b;
+    width: 100%;
+    height: 35px;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 12px;
+    color: white;
+    background: #483E5F;
+    background: linear-gradient(35deg,rgba(72, 62, 95, 1) 0%, rgba(80, 64, 93, 1) 52%, rgba(82, 66, 95, 1) 0%, rgba(81, 68, 96, 1) 100%);
+}
+
+.textarea-input {
+    margin-top: 30px;
+}
+.textarea-input textarea{
+    border: 2px solid #6e647b;
+    width: 100%;
+    height: 200px;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 12px;
+    color: white;
+    background: #483E5F;
+    background: linear-gradient(35deg,rgba(72, 62, 95, 1) 0%, rgba(80, 64, 93, 1) 52%, rgba(82, 66, 95, 1) 0%, rgba(81, 68, 96, 1) 100%);;
+}
+
+button {
+    margin-top: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 7px;
+    border: none;
+    color: #483e60;
+    font-weight: bold;
+    font-size: 13px;
+    transition: all 0.5s ease;
+}
+
+button:hover {
+    background-color: #4e406e;
+    color: white;
+}
+
+
+
